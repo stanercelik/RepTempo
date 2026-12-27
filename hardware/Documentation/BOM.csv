@@ -1,0 +1,22 @@
+﻿References,Qty per device,Part,Package / value,Mouser order no.,DigiKey order no.,Notes
+U1,1,Seeed XIAO MG24 Sense,Plug-in module,TECO,TECO,Issued; IMU/BLE/charger
+J1 J2,2,Samtec SSW-107-01-G-S,1x7 2.54 mm socket,200-SSW10701GS,612-SSW-107-01-G-S-ND,Front side; student list
+P1 P2,2,XIAO male headers,1x7 2.54 mm THT,TECO,TECO,Fit beneath XIAO module
+J3,1,JST S2B-PH-K-S(LF)(SN),JST-PH 2-pin right angle THT,306-S2BPHKSLFSNPP,455-1719-ND,"Back side, battery"
+W1,1,Adafruit 261,JST-PH plug with leads,485-261,1528-261-ND,Battery harness; verify pin polarity
+J4,1,PCB wire pads,2 plated wire pads,N/A,N/A,Two short insulated hookup wires from TECO to XIAO BAT pads
+J5,1,PCB wire pads,2 plated wire pads,N/A,N/A,Offboard M1 red/black leads
+SW2,1,C&K PCM12SMTR,SPDT SMD 300 mA,611-PCM12SMTR,401-2016-1-ND,"Back, ON/OFF battery switch"
+Q1,1,Diodes DMN3042L-7,SOT-23 NMOS,621-DMN3042L-7,DMN3042L-7DICT-ND,Motor low-side switch
+D1,1,Taiwan Semiconductor SS14,SMA Schottky 40 V / 1 A,821-SS14,1801-SS14CT-ND,"Motor flyback, cathode 3V3"
+D2,1,Lite-On LTST-C170KGKT,Green LED 0805,859-LTST-C170KGKT,160-1414-1-ND,"Added, front-edge recording LED"
+D3,1,Diodes 1N5819HW-7-F,SOD-123 Schottky 40 V / 1 A,621-1N5819HW-F,1N5819HW-FDICT-ND,"Added, battery limiter bypass, cathode BAT_XIAO"
+R1,1,Yageo RC1206FR-071KL,1 kΩ 1206 1%,603-RC1206FR-071KL,311-1.00KFRCT-ND,Gate resistor
+R2,1,Yageo RC1206FR-07100KL,100 kΩ 1206 1%,603-RC1206FR-07100KL,311-100KFRCT-ND,Gate pull-down
+R3,1,Yageo RC1206FR-07470RL,470 Ω 1206 1% 0.25 W,603-RC1206FR-07470RL,311-470FRCT-ND,"Added, LED series resistor"
+R4,1,Yageo RC1206FR-0710RL,10 Ω 1206 1% 0.25 W,603-RC1206FR-0710RL,311-10.0FRCT-ND,"Added, course battery limiter; do not bridge"
+C1,1,TDK C3216X7R1C106K160AE,10 µF 16 V X7R 1206,810-C3216X7R1C106KAE,445-173617-1-ND,Local motor supply decoupling
+M1,1,Vybronics VCLP1020B002L,"3 V 10 mm coin motor, wires",No listing found,1670-VCLP1020B002L-ND,Offboard motor
+BT1,1,Jauch LP402535JU (246497),3.7 V 380 mAh protected,No listing found,3027-LP402535JU+PCM+2WIRES50MM-ND,"Option A, proposed; confirm with TECO"
+BT1-alt,0,Jauch LP402025JU (246483),3.7 V 140 mAh protected,TECO (confirm),1908-LP402025JU+PCM+2WIRES50MM-ND,Option B; use one battery only
+PCB1,1,RepTempo PCB Rev 1.0,"24 x 30 mm, 2 layers",N/A,N/A,Course fabrication quantity 5 bare boards

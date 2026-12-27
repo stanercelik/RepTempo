@@ -1,0 +1,29 @@
+RepTempo PCB — final design-file review, 20 December 2026
+
+Course requirements
+- 24 x 30 mm nominal board outline, 2 layers, 1.6 mm board thickness.
+- 15.24 mm socket row spacing, 2.54 mm pitch, 7 contacts per side.
+- All fourteen XIAO contacts checked against the official Seeed MG24 PCB pin map and orientation.
+- D0/PC00 motor, D1/PC01 LED, physical pin 12 3V3 and physical pin 13 GND.
+- 5V/VBUS, SDA/SCL and unused pins have no electrical loads.
+- 36 track segments, 0.25 mm signal and 0.50 mm power/return; 10 vias, 0.60/0.30 mm.
+- 0.20 mm minimum copper clearance and 0.30 mm board-edge clearance enforced by supplied course/JLC rules.
+- GND copper on both layers, both layers have an RF antenna rule area. The required header holes remain at the board edge of this region.
+- Name and student ID verified in PCB 3D render and both Gerber silkscreen layers.
+- Standard SMT 0805/1206, SMA/SOD-123, SOT-23 and slide switch per selected parts/course limiter, plus through-hole wiring and headers.
+
+Electrical and mechanical review
+- Schematic to PCB parity: zero differences. No unconnected pads.
+- Gate, source, drain and both Schottky diode polarities verified.
+- Charger nominal 200 mA with F grounded (nominal 4.2 V); 10 ohm series resistor bounds nominal charge current to about 120 mA at a 3.0 V cell and about 60 mA at 3.6 V. Normal-range worst-case calculation using datasheet values: approx. 130 mA, 0.167 W.
+- 140 mAh and 380 mAh protected battery charge limits checked against Jauch datasheets. Actual battery, polarity, charge and peak discharge current require bench verification. For 140 mAh use low-power BLE and ensure the peak pack current is below 150 mA.
+- Official Seeed STEP model and socket spacing verify correct stacked orientation. The actual enclosure must leave USB-C, slide-switch and JST plug clearance.
+
+CAM and source verification
+- ZIP independently extracted and all net groups checked.
+- ERC and DRC run in KiCad 10.0.9, including schematic parity, all track errors, and every rule severity enabled: 0 errors, 0 warnings, 0 exclusions, 0 ignored checks.
+- Seven manufacturing Gerbers: F.Cu, B.Cu, both masks, both silkscreens and one closed eight-segment Edge.Cuts profile. 30 plated holes (including 10 vias), 2 non-plated switch locator holes.
+- Regenerated every manufacturing layer and both Excellon drill files from this archive's PCB source. Exact content match after normalizing only creation timestamps; Gerber job manifest matches.
+- Source project, local symbols, course DRC rules, PDF schematic, STEP assembly, BOM, 3D previews and validation reports included.
+
+Submission is ready for instructor review. Physical assembly, charging, device current, and fit in the planned enclosure remain to be tested after fabrication.
